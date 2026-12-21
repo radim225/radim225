@@ -11,6 +11,16 @@ I build data and AI tools end-to-end: pipelines that collect and clean data, sma
 - 🤖 LLM APIs, Model Context Protocol (MCP) servers, AI-assisted automation
 - 🌍 Prague, Czech Republic · Czech / English
 
+## At work
+
+BI developer and AI ambassador at a screen printing company. I look for manual work worth automating, then build the tool:
+
+- **Purchasing:** daily trend and reorder alerts from ERP data
+- **Orders:** SLA tracking in Power BI
+- **Documents:** PDF extraction triggered by incoming email (Power Automate)
+
+The code is private; the projects below are public.
+
 ## Featured projects
 
 - [portfolio-tracker](https://github.com/radim225/portfolio-tracker) – automatic Trading 212 portfolio dashboard: nightly API sync to Postgres, Next.js dashboard on Vercel.
