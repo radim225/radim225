@@ -13,7 +13,7 @@ I design and ship production data and AI automations end-to-end: from data pipel
 
 ## At work
 
-Data, AI & Automation Lead driving company-wide AI adoption — leading a 7-person AI ambassadors group, critically evaluating where AI creates real business value, and shipping production tools in close collaboration with IT:
+Data & AI Automation specialist helping teams adopt AI in practice — coordinating a 7-person AI ambassadors group, critically evaluating where AI creates real business value, and shipping production tools in close collaboration with IT:
 
 - **AI governance & agentic systems:** GitHub-backed approval workflows, Claude plugins/skills with feedback loops, knowledge bases, and Power BI + MCP integration designed to avoid vendor lock-in
 - **Purchasing & Finance automation:** daily min/max stock-check reporting from ERP data and delivery-note automation, shifting teams from manual routine to higher-value work
