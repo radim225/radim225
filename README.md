@@ -7,7 +7,7 @@
 I design and ship production data and AI automations end-to-end: from data pipelines and Power BI / Microsoft Fabric to internal web apps integrated with ERP and vendor-agnostic AI agent workflows.
 
 - 🎓 Data Analytics (bachelor's) at the Prague University of Economics and Business (VŠE), expected June 2027
-- 🛠️ Power BI (PBIP/TMDL, API), Microsoft Fabric, Python, SQL / Postgres, Next.js, FastAPI, GitHub Actions
+- 🛠️ Power BI (PBIP/TMDL, API), Microsoft Fabric, Power Automate, Python, SQL / Postgres, Next.js, FastAPI, GitHub Actions
 - 🤖 Claude (Skills, MCP, plugins), multi-agent workflows, AI governance & vendor lock-in avoidance
 - 🌍 Prague, Czech Republic · Czech / English
 
