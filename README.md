@@ -23,6 +23,7 @@ The work code is private; the personal projects below are public.
 
 ## Featured projects
 
+- [sreality-tracker-pub](https://github.com/radim225/sreality-tracker-pub) – automated Prague real-estate market tracker: Python data pipeline, price snapshots, discount detection and weekly reports.
 - [portfolio-tracker](https://github.com/radim225/portfolio-tracker) – automatic Trading 212 portfolio dashboard: nightly API sync to Postgres, Next.js dashboard on Vercel.
 - [hackathon-geo](https://github.com/radim225/hackathon-geo) – hackathon project: corporate mobility platform comparing routes, CO2 and cost (Next.js, Google Maps).
 - [interview-analyzer](https://github.com/radim225/interview-analyzer) – Streamlit app that scores interview answers with Azure AI Language.
